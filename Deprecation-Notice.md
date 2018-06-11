@@ -5,7 +5,7 @@ As such, no further development work will be done in this repository.
 
 We have left the source code and documentation up on Github for reference, but we strongly recommended you to migrate any code referencing this repository to use https://github.com/pelias/docker as soon as possible.
 
-Below you will find a guide which will assist in the migration:
+## Migration Guide
 
 #### I was using this repo, why did you deprecate it?
 
